@@ -7,7 +7,7 @@ description: "Curated open-source tools, frameworks, local model runtimes and le
 
 Curated open-source tools, frameworks, local model runtimes and learning resources for building with artificial intelligence and large language models (LLMs).
 
-!!! tip "41 hand-picked resources"
+!!! tip "42 hand-picked resources"
     Every link on this page was checked in November 2026. Know a great project that is missing? [Suggest it on GitHub](https://github.com/andriksantos/keebox/issues/new) or read the [contribution guide](contributing.md).
 
 ## Run models locally
@@ -38,6 +38,7 @@ Curated open-source tools, frameworks, local model runtimes and learning resourc
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft framework for multi-agent AI applications.
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Build resilient, stateful agents as graphs.
 - [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) - List of AI autonomous agents and frameworks.
+- [TheoremOS](https://github.com/HuggingMath/theorem-os) - Compose proof agents and check candidate proofs against the original theorem statements in Lean 4.
 
 ## Coding assistants
 
