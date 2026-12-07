@@ -16,6 +16,7 @@ Curated free, open-source developer tools you can use in the browser or self-hos
 - [CyberChef](https://github.com/gchq/CyberChef) - The cyber Swiss army knife: encoding, encryption, compression and data analysis.
 - [DevToys](https://github.com/DevToys-app/DevToys) - Swiss army knife for developers (desktop).
 - [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) - Locally hosted web app to do anything with PDFs.
+- [500Toolbox](https://www.500toolbox.com/) - 500+ free online tools for PDFs, images, video, converters and calculators, no sign-up.
 
 ## Images & media
 
