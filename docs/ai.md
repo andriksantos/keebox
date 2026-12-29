@@ -33,6 +33,7 @@ Curated open-source tools, frameworks, local model runtimes and learning resourc
 ## Agents & MCP
 
 - [Model Context Protocol servers](https://github.com/modelcontextprotocol/servers) - Reference servers that connect AI assistants to tools and data.
+- [NENE Video MCP](https://github.com/tengbot/claude-motion-mcp-starter) - Zero-auth remote Streamable HTTP MCP server (`https://mcp.nene.video/mcp`) and MIT skill for generating 60fps motion-graphics storyboards and HTML/CSS/JS snippets.
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Community collection of Model Context Protocol servers.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Framework for orchestrating role-playing, autonomous AI agents.
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft framework for multi-agent AI applications.
