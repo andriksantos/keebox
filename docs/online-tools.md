@@ -38,3 +38,4 @@ Curated free, open-source developer tools you can use in the browser or self-hos
 - [regex101 (issues & docs)](https://github.com/firasdib/Regex101) - Online regex tester and debugger.
 - [transform.tools](https://github.com/ritz078/transform) - Polyglot web converter (JSON to TS, SVG to JSX and more).
 - [Hoppscotch](https://github.com/hoppscotch/hoppscotch) - Online API testing tool.
+- [The Free Proxy List](https://thefreeproxylist.com) - Free list of public HTTP, HTTPS, SOCKS4 and SOCKS5 proxies, checked around the clock, with a keyless API and an MIT-licensed GitHub mirror.
