@@ -7,8 +7,8 @@ description: "Curated open-source game engines, frameworks, tools, free assets a
 
 Curated open-source game engines, frameworks, tools, free assets and learning resources for making games.
 
-!!! tip "19 hand-picked resources"
-    Every link on this page was checked in November 2026. Know a great project that is missing? [Suggest it on GitHub](https://github.com/andriksantos/keebox/issues/new) or read the [contribution guide](contributing.md).
+!!! tip "20 hand-picked resources"
+    The original 19 links were checked in November 2026. Know a great project that is missing? [Suggest it on GitHub](https://github.com/andriksantos/keebox/issues/new) or read the [contribution guide](contributing.md).
 
 ## Engines
 
@@ -38,6 +38,7 @@ Curated open-source game engines, frameworks, tools, free assets and learning re
 
 - [Awesome Game Development](https://github.com/Calinou/awesome-gamedev) - Free and open-source software and assets for game development.
 - [Awesome Godot](https://github.com/Calinou/awesome-godot) - Curated list of free and open-source Godot content.
+- [Reusing SpriteFrames in Godot 4](https://packmysprites.com/godot-spriteframes-multiple-sheets) - Switch character sheets in GDScript without restarting a walk cycle.
 - [Game Programming Patterns (code)](https://github.com/munificent/game-programming-patterns) - Source for the Game Programming Patterns book.
 - [Magictools](https://github.com/ellisonleao/magictools) - Game development resources to make magic happen.
 
